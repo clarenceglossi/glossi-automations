@@ -2,14 +2,5 @@
   "framework": "nextjs",
   "buildCommand": "npm run build",
   "devCommand": "npm run dev",
-  "installCommand": "npm install",
-  "env": {
-    "APOLLO_API_KEY": "@apollo-api-key",
-    "ATTIO_API_KEY": "@attio-api-key",
-    "SLACK_BOT_TOKEN": "@slack-bot-token",
-    "SLACK_SIGNING_SECRET": "@slack-signing-secret",
-    "SLACK_SIGNUPS_CHANNEL_ID": "@slack-signups-channel-id",
-    "SLACK_DAHLIA_USER_ID": "@slack-dahlia-user-id",
-    "SLACK_CLARENCE_USER_ID": "@slack-clarence-user-id"
-  }
+  "installCommand": "npm install"
 }
